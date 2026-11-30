@@ -1,0 +1,146 @@
+.container {
+  max-width: 720px;
+  margin: 40px auto;
+  padding: 32px;
+  background: #ffffff;
+  border-radius: 16px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.08);
+  font-family: 'Segoe UI', system-ui, -apple-system, sans-serif;
+  color: #1f2937;
+}
+
+.container h2 {
+  margin-top: 0;
+  color: #111827;
+}
+
+.container input[type="text"],
+.container input:not([type]),
+.container textarea {
+  width: 100%;
+  box-sizing: border-box;
+  padding: 12px 14px;
+  margin: 8px 0;
+  border: 1.5px solid #e5e7eb;
+  border-radius: 10px;
+  font-size: 15px;
+  font-family: inherit;
+  transition: border-color 0.2s, box-shadow 0.2s;
+  outline: none;
+  background: #f9fafb;
+}
+
+.container input:focus,
+.container textarea:focus {
+  border-color: #6366f1;
+  box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.15);
+  background: #fff;
+}
+
+.container textarea {
+  min-height: 110px;
+  resize: vertical;
+}
+
+.container input[type="file"] {
+  margin: 12px 0;
+  font-size: 14px;
+}
+
+.starsList {
+  list-style: none;
+  display: flex;
+  gap: 6px;
+  padding: 0;
+  margin: 4px 0 16px;
+}
+
+.starsList li {
+  font-size: 30px;
+  cursor: pointer;
+  color: #f59e0b;
+  user-select: none;
+  transition: transform 0.15s;
+}
+
+.starsList li:hover {
+  transform: scale(1.2);
+}
+
+.photosList {
+  list-style: none;
+  padding: 0;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin: 16px 0;
+}
+
+.photosList li {
+  position: relative;
+  border-radius: 12px;
+  overflow: hidden;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.1);
+  background: #f3f4f6;
+}
+
+.photosList img {
+  display: block;
+  width: 160px;
+  height: 160px;
+  object-fit: cover;
+}
+
+.removePhoto {
+  position: absolute;
+  top: 6px;
+  right: 6px;
+  width: 26px;
+  height: 26px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0;
+  background: rgba(239, 68, 68, 0.9);
+  color: #fff;
+  border-radius: 50%;
+  font-size: 13px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.removePhoto:hover {
+  background: #dc2626;
+}
+
+.submitBtn {
+  display: block;
+  width: 100%;
+  margin-top: 20px;
+  padding: 14px;
+  background: linear-gradient(135deg, #6366f1, #8b5cf6);
+  color: #fff;
+  border: none;
+  border-radius: 10px;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.15s, box-shadow 0.15s;
+}
+
+.submitBtn:hover {
+  transform: translateY(-1px);
+  box-shadow: 0 8px 20px rgba(99, 102, 241, 0.35);
+}
+
+.submitBtn:active {
+  transform: translateY(0);
+}
+
+.label {
+  font-weight: 600;
+  color: #374151;
+  margin: 16px 0 4px;
+  display: block;
+}
